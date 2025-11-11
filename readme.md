@@ -1,4 +1,4 @@
-# Haroc és varázsló
+# Harcos és varázsló
 
 ## python projekt osztályokkal
 
